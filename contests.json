@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T10:41:21.433179+00:00",
+  "updated_at": "2026-12-16T06:24:54.093786+00:00",
   "sources_checked": [
     "Contest Girl",
     "Contest Scoop",
@@ -11,18 +11,6 @@
   ],
   "contests": [
     {
-      "id": "c606c623fbe3",
-      "title": "Win a Disney World Vacation – WNetwork Countdown to…",
-      "sponsor": "",
-      "prize": 10741.0,
-      "expiry": "",
-      "frequency": "Weekly",
-      "eligibility": "Canada",
-      "source": "Contest Scoop",
-      "url": "https://www.contestscoop.com/wnetwork-com-hallmark-contest/",
-      "note": "Win a Disney World Vacation – WNetwork Countdown to… Prize: 5-night/6-day Walt Disney World vacation for 4, round-trip airfare, ground transfers, hotel, 6-day Park Hopper Plus tickets, US$600 Disney Gift Card (approx. US$10,741 total value) Ends: Dec 31/26 Who: Canada, age of majority How: Watch W Network, find weekly code word & submit online form Entry limit: 1 entry/weekly code word Enter at: Visit W Network Read More Canadian Contests Weekly Contests Win trips Angie B"
-    },
-    {
       "id": "46ec7841e30b",
       "title": "Golf PEI Contest: Win a $10,000 golf vacation to…",
       "sponsor": "",
@@ -32,7 +20,19 @@
       "eligibility": "Canada",
       "source": "Contest Scoop",
       "url": "https://www.contestscoop.com/golf-pei-contest/",
-      "note": "Golf PEI Contest: Win a $10,000 golf vacation to… Prize: $10,000 golf vacation package including $7,500 golf and accommodation gift cards, $1,000 restaurant gift cards, $1,000 rental car voucher, $500 Island activities, and 4 tickets to the 2028 Charlottetown Festival Ends: Oct 31/27 Who: 18+, Canada How: Submit online form Entry limit: Single entry Enter at: Visit Golf PEI Read More Canadian Contests Sweepstakes Win trips Angie B"
+      "note": "Golf PEI Contest: Win a $10,000 golf vacation to… Prize: $10,000 golf vacation package including $7,500 golf and accommodation gift cards, $1,000 restaurant gift cards, $1,000 rental car voucher, $500 Island activities, and 4 tickets to the 2028 Charlottetown Festival Ends: Oct 31/27 Who: 18+, How: Submit online form Entry limit: Single entry Enter at: Visit Golf PEI Read More Canadian Contests Sweepstakes Win trips Angie B"
+    },
+    {
+      "id": "c362cc6af99a",
+      "title": "Win Nassau Bahamas Luxury Getaway with Air Canada Vacations",
+      "sponsor": "",
+      "prize": 9260.0,
+      "expiry": "",
+      "frequency": "Daily",
+      "eligibility": "Canada",
+      "source": "Contest Scoop",
+      "url": "https://www.contestscoop.com/air-canada-vacations-contest/",
+      "note": "Win Nassau Bahamas Luxury Getaway with Air Canada Vacations Prize: Round-trip economy flights for 2 to Nassau, Bahamas + 4-night stay at SLS Baha Mar in an Ocean View One Bedroom Residence with daily breakfast (ARV $9,260 CAD) Ends: Dec 20/26 Who: Canada, age of majority How: Complete online questionnaire or mail-in 50-word essay Entry Limit: Single entry Enter at: Visit Air Canada Vacations Draw Date: Jan 6/27 Read More Canadian Contests Win Gift Cards Win trips KIM"
     },
     {
       "id": "c7242d2d2902",
@@ -59,6 +59,18 @@
       "note": "Win Lexar x ZOTAC x Wired2Fire Gaming PC Prize: 1 Lexar x ZOTAC x Wired2Fire Gaming PC (RTX 5070, AMD Ryzen 7 9800X3D, 32GB DDR5 RAM, 4TB SSD; approx. $5,200 USD) Ends: Jan 3/27 Who: International, subject to restrictions; void where prohibited How: Complete Gleam form, social media follows, likes and website visits Entry Limit: Multiple entries via qualifying actions Enter: Visit Lexar Giveaway Read More Canadian Contests Sweepstakes Win Electronics Angie B"
     },
     {
+      "id": "4bfbf88d1fd3",
+      "title": "Junos Award Contest: Win Trip to 2027 Junos in…",
+      "sponsor": "",
+      "prize": 4000.0,
+      "expiry": "",
+      "frequency": "Single",
+      "eligibility": "Canada",
+      "source": "Contest Scoop",
+      "url": "https://www.contestscoop.com/win-trip-juno-awards/",
+      "note": "Junos Award Contest: Win Trip to 2027 Junos in… Prize: Trip for 2 to Winnipeg, MB (Apr 2–5/27), return airfare, 3-night hotel stay, JUNO red carpet experience, Our Lady Peace meet & greet, 2 JUNO Awards broadcast tickets, 2 JUNO Week event tickets, JUNO prize pack and Audio-Technica AT-SP3X speakers ($4,000 value) Starts: Dec 14/26 Ends: Feb 1/27 Who: Canada, age of majority How: Enter online Entry Limit: 1 entry/day Enter at: Enter at Postmedia Read More Canadian Contests Popular Contests Win t"
+    },
+    {
       "id": "eafeca15e699",
       "title": "Sonacosmetics Sweepstakes: Win Caribbean Cruise or All-inclusive Getaway",
       "sponsor": "",
@@ -71,8 +83,8 @@
       "note": "Sonacosmetics Sweepstakes: Win Caribbean Cruise or All-inclusive Getaway Prize: 2 winners receive $2,500 USD travel credit each toward a Caribbean cruise or all-inclusive getaway for two Ends: Dec 30/26 Who: Worldwide, legal age How: Submit online entry form Entry limit: Single entry Enter at: Visit Sonacosmetics Read More Canadian Contests Sweepstakes Win a Cruise Win trips Angie B"
     },
     {
-      "id": "444fcfee5560",
-      "title": "Win Championship Weekend Packages to the Scotties Tournament of…",
+      "id": "f829dbe10bc0",
+      "title": "Win KENT Prize, Championship Scotties Tournament of Hearts Championship…",
       "sponsor": "",
       "prize": 2500.0,
       "expiry": "",
@@ -80,31 +92,31 @@
       "eligibility": "Canada",
       "source": "Contest Scoop",
       "url": "https://www.contestscoop.com/ctv-atlantic-contests/",
-      "note": "Win Championship Weekend Packages to the Scotties Tournament of… Prize: $2,500 Charm Diamond Centres gift card Contest Ends: Dec 12/26 Who: NB, NS, PE, age of majority How: Submit online entry form Entry Limit: 1 entry/day + 4 bonus entries Enter at: Visit CTV Atlantic Read More Canadian Contests Win Cash Win Gift Cards KIM"
+      "note": "Win KENT Prize, Championship Scotties Tournament of Hearts Championship… Prize: $2,500 Charm Diamond Centres gift card Contest Ends: Dec 12/26 Who: NB, NS, PE, age of majority How: Submit online entry form Entry Limit: 1 entry/day + 4 bonus entries Enter at: Visit CTV Atlantic Read More Canadian Contests Win Cash Win Gift Cards KIM"
     },
     {
-      "id": "06469de0a9f8",
-      "title": "Country 101.1 Contest: Win Robin & PJ’s $1,000 Holiday…",
+      "id": "aeca74e11a38",
+      "title": "Paddling Mag Contest: Win Five Days Of Giveaways",
       "sponsor": "",
-      "prize": 2000.0,
+      "prize": 1599.0,
       "expiry": "",
       "frequency": "Daily",
       "eligibility": "Canada",
       "source": "Contest Scoop",
-      "url": "https://www.contestscoop.com/country-101-1-ottawa-radio-contest/",
-      "note": "Country 101.1 Contest: Win Robin & PJ’s $1,000 Holiday… Prize: 2 x $1,000 cash prizes ($2,000 total) Contest Ends: Dec 17/26 Draw Dates: Dec 11 & Dec 18/26 Open to: Legal residents of ON and QC, age of majority Entry: Text the hourly code word to 269-269 within 5 minutes Entry Limit: Once per code word Enter: Visit Seek Your Sounds Read More Canadian Contests Daily Entry Win Cash Angie B"
+      "url": "https://www.contestscoop.com/paddling-magazine-sweepstakes/",
+      "note": "Paddling Mag Contest: Win Five Days Of Giveaways Prize: Mustang Survival Women’s Helix CCS Dry Suit ($1,599) Ends: Dec 18/26 Who: Canada, 18+ How: Submit online form Entry limit: Single entry Enter at: Visit Paddling Mag Read More Canadian Contests Daily Entry Angie B"
     },
     {
-      "id": "fb62d42d7ab3",
-      "title": "Smittys Ca Contest: Win $2,000 WestJet Gift Card, $1,000…",
+      "id": "cfebe9d88b8a",
+      "title": "Win Epson projector, $1,049, Maxi-Cosi stroller and infant car…",
       "sponsor": "",
-      "prize": 2000.0,
+      "prize": 1049.0,
       "expiry": "",
-      "frequency": "Single",
+      "frequency": "Daily",
       "eligibility": "Canada",
       "source": "Contest Scoop",
-      "url": "https://www.contestscoop.com/smittys-canada-contest/",
-      "note": "Smittys Ca Contest: Win $2,000 WestJet Gift Card, $1,000… Prize: $2,000 WestJet Gift Card, $1,000 Visa Gift Card, $500 Amazon Gift Card Ends: Dec 31/26 Who: Canada (excluding QC), age of majority How: Sign up for MySmitty’s Rewards Entry limit: Single entry Enter at: Enter at Smitty’s Read More Canadian Contests Win Gift Cards Angie B"
+      "url": "https://www.contestscoop.com/cp24-contest/",
+      "note": "Win Epson projector, $1,049, Maxi-Cosi stroller and infant car… Prizes: Win Epson projector, $1,049,a Maxi-Cosi stroller and infant car seat, a Hisense 55-inch UR8SG RGB MiniLED AI TV 180Hz – Google TV, a Nespresso Prize Pack valued at $351, a LEGO Godzilla Set valued at $629.99 and more. Entry Dates: December 2026 (dates vary by prize). Watch and listen to CP24 for daily holiday entry codes in the post below. Enter: CP24 Holiday Giveaways Read More Canadian Contests Daily Entry Win Gift Cards K"
     },
     {
       "id": "23dada87a154",
@@ -155,28 +167,28 @@
       "note": "Win a Panorama Mountain Resort Ski Getaway | CTV… Prize: 2-night stay at Approach Hotel, Panorama Mountain Resort + 2 adult 1-day lift tickets (ARV $950) Entry Dates: Dec 14/26 – Dec 27/26 Who: AB, age of majority How: Submit online entry form Entry Limit: 1 entry/day + bonus entries Enter at: Enter at CTV Calgary Read More Canadian Contests Win trips KIM"
     },
     {
-      "id": "d7bb4b5b0787",
-      "title": "Win a Hisense TV, Nespresso Prize, $300 Jimmy John’s…",
+      "id": "6aac124b245f",
+      "title": "Win Brita Canada & Lagostina Holiday Hosting Giveaway",
       "sponsor": "",
-      "prize": 629.99,
-      "expiry": "",
-      "frequency": "Daily",
-      "eligibility": "Canada",
-      "source": "Contest Scoop",
-      "url": "https://www.contestscoop.com/cp24-contest/",
-      "note": "Win a Hisense TV, Nespresso Prize, $300 Jimmy John’s… Prizes: Win a Hisense 55-inch UR8SG RGB MiniLED AI TV 180Hz – Google TV, a Nespresso Prize Pack valued at $351, a LEGO Godzilla Set valued at $629.99 and more. Entry Dates: December 2026 (dates vary by prize). Watch and listen to CP24 for daily holiday entry codes in the post below. Enter: CP24 Holiday Giveaways Read More Canadian Contests Daily Entry Win Gift Cards KIM"
-    },
-    {
-      "id": "7a672932784a",
-      "title": "Crabby Joes NHL Contest: Win tickets to a 2027…",
-      "sponsor": "",
-      "prize": 500.0,
+      "prize": 713.26,
       "expiry": "",
       "frequency": "Single",
       "eligibility": "Canada",
       "source": "Contest Scoop",
-      "url": "https://www.contestscoop.com/crabby-joes-contest/",
-      "note": "Crabby Joes NHL Contest: Win tickets to a 2027… Prize: 10 pairs of 2026–2027 NHL regular-season tickets ($500 each) Ends: Apr 5/27 Who: Canada, age 19+ How: Scan QR code at participating Crabby Joe’s location and submit online form Entry Limit: 1 entry/person/email per visit Enter at: Visit Crabby Joe’s Read More Canadian Contests Angie B"
+      "url": "https://www.contestscoop.com/brita-canada-contest/",
+      "note": "Win Brita Canada & Lagostina Holiday Hosting Giveaway Prize: Brita Denali Pitcher with Elite Filter, extra Elite Filter, Ultra Max 27-Cup Dispenser with Elite Filter, Bronzeo Stainless Steel 12-Piece Cookware Set and Bronzeo 6-Piece Knife Set ($713.26) Ends: Dec 21/26 Who: Canada, age of majority How: Follow @brita.canada and @lagostinacanada, like post and comment Entry limit: Not specified Enter at: Visit Brita Canada Read More Canadian Contests Win trips Angie B"
+    },
+    {
+      "id": "2e63a6f26448",
+      "title": "Amazon CA Contest: Win $500 Amazon Gift Card",
+      "sponsor": "",
+      "prize": 500.0,
+      "expiry": "",
+      "frequency": "Daily",
+      "eligibility": "Canada",
+      "source": "Contest Scoop",
+      "url": "https://www.contestscoop.com/amazon-canada-contest/",
+      "note": "Amazon CA Contest: Win $500 Amazon Gift Card Prize: 20 Contemporary Romance eBooks + $300 Amazon Gift Card Ends: Oct 30/26 Who: Worldwide, 18+ How: Submit online form Entry limit: 1 entry/person Enter at: Visit Book Throne Read More Canadian Contests Daily Entry Popular Contests Sweepstakes Win Gift Cards Angie B."
     },
     {
       "id": "bec32cfcc31d",
@@ -213,6 +225,18 @@
       "source": "Contest Canada",
       "url": "https://landingmail.com/subscribe/jhm8njbna31d",
       "note": "Daily Updates Want a chance to win a $200 grocery gift card ? Join the thousands of members who get our daily email! Subscribe Now!"
+    },
+    {
+      "id": "c6f5ece65a9c",
+      "title": "No Frills Contest: Win a $100 No Frills Gift…",
+      "sponsor": "",
+      "prize": 100.0,
+      "expiry": "",
+      "frequency": "Single",
+      "eligibility": "Canada",
+      "source": "Contest Scoop",
+      "url": "https://www.contestscoop.com/no-frills-canada-contest/",
+      "note": "No Frills Contest: Win a $100 No Frills Gift… Prize: $100 No Frills Gift Card Ends: Apr 4/27 Who: Canada How: Submit online form Entry limit: 1 entry/day per email + unlimited bonus entries Enter at: Visit Flyers Online Read More Canadian Contests Win Gift Cards Angie B"
     },
     {
       "id": "38356734317b",
@@ -371,6 +395,18 @@
       "note": "Canadian Contests Find Canadian Contests & Giveaways Updated daily! Discover Canadian contests and giveaways open to residents across Canada. Find free online sweepstakes, promotions and exciting opportunities to win prizes, including dream vacations , gift cards, shopping sprees, cash prizes , cars , beauty prizes and electronics. Looking for bigger prizes? Explore our Big Contests Worth Entering in Canada . Sign up for the free ContestScoop newsletter to discover new giveaways and promotions. "
     },
     {
+      "id": "863f27fdf6cc",
+      "title": "Entered Dec 15❤️",
+      "sponsor": "",
+      "prize": 0,
+      "expiry": "",
+      "frequency": "Single",
+      "eligibility": "Canada",
+      "source": "Contest Canada",
+      "url": "https://www.contestcanada.net/2026/12/14/win-a-delonghi-espresso-machine-valued-at-2500-4/comment-page-1/#comment-1013986",
+      "note": "Brigitte Inderbitzin said Entered Dec 15❤️"
+    },
+    {
       "id": "a7ddcef06730",
       "title": "Entered❤️",
       "sponsor": "",
@@ -381,18 +417,6 @@
       "source": "Contest Canada",
       "url": "https://www.contestcanada.net/2026/12/12/win-1-of-15-grocery-gift-cards-valued-at-1000-2/comment-page-1/#comment-1013981",
       "note": "Brigitte Inderbitzin said Entered❤️"
-    },
-    {
-      "id": "7537adf7330d",
-      "title": "Everybody needs a car goodluck to everybody",
-      "sponsor": "",
-      "prize": 0,
-      "expiry": "",
-      "frequency": "Single",
-      "eligibility": "Canada",
-      "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/07/win-a-2027-nissan-rogue-hybrid-valued-at-48000/comment-page-1/#comment-1013970",
-      "note": "alain lepage said Everybody needs a car goodluck to everybody"
     },
     {
       "id": "189f46b6d88d",
@@ -429,18 +453,6 @@
       "source": "Contest Canada",
       "url": "https://www.contestcanada.net/#",
       "note": "For Brands Overview Promote Your Product Promote Your Contest Build A Contest"
-    },
-    {
-      "id": "4b77db091d26",
-      "title": "Fragrancebuy 12 Days of Scent-Mas Giveaway",
-      "sponsor": "",
-      "prize": 0,
-      "expiry": "",
-      "frequency": "Daily",
-      "eligibility": "Canada",
-      "source": "Contest Scoop",
-      "url": "https://www.contestscoop.com/fragrancebuy-12-days-of-scent-mas-giveaway/",
-      "note": "Fragrancebuy 12 Days of Scent-Mas Giveaway Prize: Fragrances, gift cards, exclusive discounts and Christmas Day surprise Open to: Canada Entry: Complete online activities and bonus challenges Entry Limit: Multiple entries; daily bonus entries available Contest Period: Dec 12–23/26 Winners: 12 daily winners; additional Christmas Day surprise Enter: Visit Fragrancebuy Read More Canadian Contests Trending Contests Angie B"
     },
     {
       "id": "86646d1c5f41",
@@ -503,30 +515,6 @@
       "note": "alain lepage said I wounder if thats true we all know amazon is not..."
     },
     {
-      "id": "290dc2327e23",
-      "title": "I,m a collector of everything",
-      "sponsor": "",
-      "prize": 0,
-      "expiry": "",
-      "frequency": "Single",
-      "eligibility": "Canada",
-      "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/08/win-1-of-15-gaming-and-miniatures-prizes-with-a-total-value-of-1529/comment-page-1/#comment-1013968",
-      "note": "alain lepage said I,m a collector of everything"
-    },
-    {
-      "id": "b26f8596df32",
-      "title": "Kayak Giveaway: Win a CATCH Kicker Kayak Giveaway",
-      "sponsor": "",
-      "prize": 0,
-      "expiry": "",
-      "frequency": "Single",
-      "eligibility": "Canada",
-      "source": "Contest Scoop",
-      "url": "https://www.contestscoop.com/kayak-giveaway/",
-      "note": "Kayak Giveaway: Win a CATCH Kicker Kayak Giveaway Prize: CATCH Kicker 110 HDII, CATCH 250 paddle and fishing crate Ends: Dec 17/26 Who: Canada and US, age of majority (exclusions apply) How: Submit online entry form, optional bonus actions Entry limit: Single entry, bonus entries available Enter at: Visit Confluence Outdoor Read More Canadian Contests Popular Contests Sweepstakes KIM"
-    },
-    {
       "id": "fd5bcd3adf24",
       "title": "List of 2026 Holiday Giveaways & Prizes",
       "sponsor": "",
@@ -537,18 +525,6 @@
       "source": "Contest Scoop",
       "url": "https://www.contestscoop.com/holiday-giveaways-canada/",
       "note": "List of 2026 Holiday Giveaways & Prizes Shake a snowglobe, Open a Calendar door, Wrap a virtual gift ….! The countdown to Christmas has begun with countless companies and brands holding their annual 12 (24) days of Giveaways. Read More Canadian Contests Daily Entry Facebook Health & Wellness Prizes Instagram Play to Win Popular Contests Win Beauty Prizes Win Cash Win Electronics Win Gift Cards Win Prize Packs Win Shopping Sprees Win trips KIM"
-    },
-    {
-      "id": "8bcdef496dee",
-      "title": "My favorite passtime takeing pictures",
-      "sponsor": "",
-      "prize": 0,
-      "expiry": "",
-      "frequency": "Single",
-      "eligibility": "Canada",
-      "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/09/win-a-nikon-camera-lens-package-valued-at-2339/comment-page-1/#comment-1013967",
-      "note": "alain lepage said My favorite passtime takeing pictures"
     },
     {
       "id": "f7e9809b175f",
@@ -563,16 +539,16 @@
       "note": "alain lepage said Need this to pay bill,s"
     },
     {
-      "id": "5ec88f14c41f",
-      "title": "O my this would be the best thing that ever happen...",
+      "id": "db3f3c5ae026",
+      "title": "nice prize",
       "sponsor": "",
       "prize": 0,
       "expiry": "",
       "frequency": "Single",
       "eligibility": "Canada",
       "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/07/win-75000-for-the-purchase-of-a-new-2026-27-automobile/comment-page-1/#comment-1013969",
-      "note": "alain lepage said O my this would be the best thing that ever happen..."
+      "url": "https://www.contestcanada.net/2026/12/10/win-a-2-night-stay-at-crystal-lodge-in-whistler-bc-with-activity-package-valued-at-3826/comment-page-1/#comment-1013982",
+      "note": "Sofiia Halan said nice prize"
     },
     {
       "id": "20717335ae5e",
@@ -683,16 +659,16 @@
       "note": "alain lepage said That would be cool i work as a intervention agent..."
     },
     {
-      "id": "8b704ec2301a",
-      "title": "That would pay some bills",
+      "id": "c98e3f919a7d",
+      "title": "THIS DOESN’T LET ANYONE ENTER…JUST DIS...",
       "sponsor": "",
       "prize": 0,
       "expiry": "",
       "frequency": "Single",
       "eligibility": "Canada",
       "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/07/win-a-visa-gift-card-valued-at-2000-4/comment-page-1/#comment-1013971",
-      "note": "alain lepage said That would pay some bills"
+      "url": "https://www.contestcanada.net/2026/12/13/win-a-casio-electric-organ-valued-at-1000/comment-page-1/#comment-1013983",
+      "note": "Em said THIS DOESN’T LET ANYONE ENTER…JUST DIS..."
     },
     {
       "id": "713336e98868",
@@ -707,16 +683,16 @@
       "note": "Travel & Vacation Giveaways"
     },
     {
-      "id": "14b5b44f06fa",
-      "title": "Win Nintendo Switch 2 Christmas Bundle with Mario Kart…",
+      "id": "709088abb35e",
+      "title": "Win Midea Refrigerator, Electric Range, Dishwasher,Microwave & Espresso Maker",
       "sponsor": "",
       "prize": 0,
       "expiry": "",
       "frequency": "Single",
       "eligibility": "Canada",
       "source": "Contest Scoop",
-      "url": "https://www.contestscoop.com/dhl-com-sweepstakes/",
-      "note": "Win Nintendo Switch 2 Christmas Bundle with Mario Kart… Prize: Nintendo Switch 2 Christmas Bundle featuring Mario Kart World; 5 handcrafted miniature bobsleds Ends: Dec 31/26 Who: International, age 18+ How: Answer quiz, complete entry form and confirm email Entry limit: Single entry Enter: Visit DHL Read More Canadian Contests Sweepstakes Angie B"
+      "url": "https://www.contestscoop.com/midea-canada-contest/",
+      "note": "Win Midea Refrigerator, Electric Range, Dishwasher,Microwave & Espresso Maker Prize: 5 Midea appliances (French Door Refrigerator, Electric Range, Dishwasher, Over-the-Range Microwave, Espresso Maker), 5 winners Ends: Dec 31/26 Who: Canada, age of majority (verify official terms) How: Follow @midea.canada, like post & tag 3 friends Entry limit: Unlimited (each additional comment tagging 3 new friends counts as 1 entry) Enter at: Visit Midea Canada Read More Canadian Contests Win Appliances Win G"
     },
     {
       "id": "af1f5729580e",
@@ -851,18 +827,6 @@
       "note": "Win 1 of 12 prizes with a total value of $6,000 in the iCash “12 Days of Holiday Giveaways” The iCash “12 Days of Holiday Giveaways” starts today! So let’s get the snowball rolling. To enter: – Step 1: Enter your name + email in today’s giveaway draw linked below! – Step 2: Head to the iCash social media pages (FB, IG, Twitter, Threads, Tiktok, Pinterest, and YT) and tell us: Whats the ONE thing that officially puts you in the holiday spirit? (Commenting on all 7 pages = 7 chances to win!). – St"
     },
     {
-      "id": "3dd3f2e68df6",
-      "title": "Win a pair of CFL 2027 season passes & No Frills gift card & Esso Gas card valued at $5,000",
-      "sponsor": "",
-      "prize": 5000.0,
-      "expiry": "December 16, 2026",
-      "frequency": "Single",
-      "eligibility": "Canada",
-      "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/14/win-a-pair-of-cfl-2027-season-passes-no-frills-gift-card-esso-gas-card-valued-at-5000/",
-      "note": "Win a pair of CFL 2027 season passes & No Frills gift card & Esso Gas card valued at $5,000 You can win a nice prize pack that includes CFL season tickets and gift cards from No Frills and Esso ($5,000 total value). Entry Frequency: single Not open to: QC Expires: December 16, 2026 https://cfl.ca/nofrills-holiday-sweeps-contest"
-    },
-    {
       "id": "62ba323fa74d",
       "title": "Win 1 of 5 cash prizes in the HUGE $1,000 Christmas Giveaway 2026",
       "sponsor": "",
@@ -875,88 +839,88 @@
       "note": "Win 1 of 5 cash prizes in the HUGE $1,000 Christmas Giveaway 2026 It’s the 14th annual Christmas Giveaway from GeniusCash and there are some great cash prizes to be won: $500, $250, $150, and 2 prizes of $50. You can get up to 60 entries in total, starting with 10 contest entries for downloading and registering for the GeniusCash app. Entry Frequency: Up to 60 entries Not open to: QC Age: age of majority Expires: December 16, 2026 https://geniuscash.com/s/wyIBxafXeDEV"
     },
     {
-      "id": "2250b5c6062e",
-      "title": "Win a 2-night accommodation package in Ontario valued at $1,620",
+      "id": "44c5196b354e",
+      "title": "Win a Made4 snow thrower valued at $1,800",
       "sponsor": "",
-      "prize": 1620.0,
-      "expiry": "December 20, 2026",
-      "frequency": "Single",
-      "eligibility": "Ontario",
+      "prize": 1800.0,
+      "expiry": "December 19, 2026",
+      "frequency": "Daily",
+      "eligibility": "Canada",
       "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/14/win-a-2-night-accommodation-package-in-ontario-valued-at-1620/",
-      "note": "Win a 2-night accommodation package in Ontario valued at $1,620 You can win a 2-night getaway in Ontario, valued at $1,620. Entry Frequency: single Not open to: QC Expires: December 20, 2026 https://gleam.io/nxTaK/wander-niagara-winter-getaway"
+      "url": "https://www.contestcanada.net/2026/12/15/win-a-made4-snow-thrower-valued-at-1800/",
+      "note": "Win a Made4 snow thrower valued at $1,800 NB, NS, PEI and NL residents, you can win a snow thrower valued at $1,800. Entry Frequency: daily Open to: NB, NS, PE, NL Expires: December 19, 2026 https://www.ctvnews.ca/atlantic/contest-four/"
     },
     {
-      "id": "abffc318b2b5",
-      "title": "Win 1 of 2 prizes of 25,000 Air France points valued at $250",
+      "id": "0b72003cbe84",
+      "title": "Win 1 of 27 pairs of New Year’s Eve tickets in Toronto, valued at $150",
       "sponsor": "",
-      "prize": 250.0,
-      "expiry": "December 21, 2026",
+      "prize": 150.0,
+      "expiry": "December 27, 2026",
       "frequency": "Single",
       "eligibility": "Canada",
       "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/14/win-1-of-2-prizes-of-25000-air-france-points-valued-at-250/",
-      "note": "Win 1 of 2 prizes of 25,000 Air France points valued at $250 Two winners will receive 25k in Air France points ($250 value). These can also be converted into Westjet points. Entry Frequency: single Expires: December 21, 2026 https://www.rewardscanada.ca/25/25years-air-france-klm.html"
+      "url": "https://www.contestcanada.net/2026/12/15/win-1-of-27-pairs-of-new-years-eve-tickets-in-toronto-valued-at-150/",
+      "note": "Win 1 of 27 pairs of New Year’s Eve tickets in Toronto, valued at $150 27 winners will receive a pair of tickets for the New Years Eve show in Toronto ($150 value). Entry Frequency: single Not open to: QC Expires: December 27, 2026 https://www.chch.com/contest/the-countdown-tickets/"
     },
     {
-      "id": "93d916688044",
-      "title": "Win 1 of 130 Vaseline prize packs valued at $80",
-      "sponsor": "",
-      "prize": 80.0,
-      "expiry": "December 21, 2026",
-      "frequency": "Single",
-      "eligibility": "Canada",
-      "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/14/win-1-of-130-vaseline-prize-packs-valued-at-80/",
-      "note": "Win 1 of 130 Vaseline prize packs valued at $80 @vaselinebrandca has an Instagram contest and you can win 1 of 130 Vaseline prize packs ($80 value). Entry Frequency: single Expires: December 21, 2026 https://www.instagram.com/vaselinebrandca/reel/DgadwW8xz80/"
-    },
-    {
-      "id": "8198ef75b21d",
-      "title": "Win a 1-week all-inclusive Club Med package for a family of 4 in Mexico or Dominican Republic valued at $5,000",
-      "sponsor": "",
-      "prize": 63000.0,
-      "expiry": "December 22, 2026",
-      "frequency": "Single",
-      "eligibility": "Canada",
-      "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/14/win-a-1-week-all-inclusive-club-med-package-for-a-family-of-4-in-mexico-or-dominican-republic-valued-at-5000/",
-      "note": "December 14th, 2026 Win a 1-week all-inclusive Club Med package for a family of 4 in Mexico or Dominican Republic valued at $5,000 We’ve got over $63,000 in new contest prize values today. First up, you can win an all-inclusive Club Med stay for 4 in Mexico or DR, valued at $5,000. Entry Frequency: single Not open to: QC Expires: December 22, 2026 https://sweepwidget.com/c/103540-6gr7w4vt"
-    },
-    {
-      "id": "49a47a6f8cc4",
-      "title": "Win a pair of Porter Airlines tickets valued at $1,000 or a pair of Toronto Raptors NBA tickets valued at $500",
+      "id": "ea8c7ebb6614",
+      "title": "Win an assortment of gift cards valued at $1,000",
       "sponsor": "",
       "prize": 1000.0,
-      "expiry": "December 22, 2026",
-      "frequency": "Single",
-      "eligibility": "Canada",
-      "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/14/win-a-pair-of-porter-airlines-tickets-valued-at-1000-or-a-pair-of-toronto-raptors-nba-tickets-valued-at-500/",
-      "note": "Win a pair of Porter Airlines tickets valued at $1,000 or a pair of Toronto Raptors NBA tickets valued at $500 You can win Porter flight tickets worth $1,000 or a pair of Raptors tickets ($500 value). Entry Frequency: single Expires: December 22, 2026 https://m.cmpgn.page/2T7PQF"
-    },
-    {
-      "id": "78e1feb9c3a6",
-      "title": "Win $2,500 and a Cwench Hydration prize pack valued at $3,800",
-      "sponsor": "",
-      "prize": 3800.0,
       "expiry": "December 31, 2026",
       "frequency": "Single",
       "eligibility": "Canada",
       "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/14/win-2500-and-a-cwench-hydration-prize-pack-valued-at-3800/",
-      "note": "Win $2,500 and a Cwench Hydration prize pack valued at $3,800 This one is for hockey teams. You can win $2,500 and a prize pack from Cwench ($3,800 total value). Entry Frequency: single Expires: December 31, 2026 https://app.viralsweep.com/sweeps/full/0a19a4-241181?framed=1"
+      "url": "https://www.contestcanada.net/2026/12/15/win-an-assortment-of-gift-cards-valued-at-1000/",
+      "note": "Win an assortment of gift cards valued at $1,000 BC residents, you can win a bunch of gift cards, valued at $1,000 in total. Entry Frequency: single Open to: BC Expires: December 31, 2026 https://thedrive.ca/winbig/"
     },
     {
-      "id": "581836682bac",
-      "title": "Win a De’longhi espresso machine valued at $2,500",
+      "id": "b2a10aebda47",
+      "title": "Win an Ion Fishing prize pack valued at $1,000",
       "sponsor": "",
-      "prize": 2500.0,
+      "prize": 1000.0,
+      "expiry": "December 31, 2026",
+      "frequency": "Monthly",
+      "eligibility": "Canada",
+      "source": "Contest Canada",
+      "url": "https://www.contestcanada.net/2026/12/15/win-an-ion-fishing-prize-pack-valued-at-1000/",
+      "note": "Win an Ion Fishing prize pack valued at $1,000 You can win a prize pack of fishing gear valued at $1,000. Entry Frequency: single Expires: December 31, 2026 https://thefishinhole.com/monthly-fishing-contest/"
+    },
+    {
+      "id": "26ded89fb6f9",
+      "title": "Win a 1-year supply of Kruger products valued at $800",
+      "sponsor": "",
+      "prize": 800.0,
       "expiry": "December 31, 2026",
       "frequency": "Single",
       "eligibility": "Canada",
       "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/14/win-a-delonghi-espresso-machine-valued-at-2500-4/",
-      "note": "Win a De’longhi espresso machine valued at $2,500 Here’s a chance to win an espresso machine valued at $2,500. Entry Frequency: single Expires: December 31, 2026 https://www.linenchest.com/en_ca/delonghi-eletta-explore-contest-2"
+      "url": "https://www.contestcanada.net/2026/12/15/win-a-1-year-supply-of-kruger-products-valued-at-800-6/",
+      "note": "Win a 1-year supply of Kruger products valued at $800 Here’s a chance to win a year’s worth of paper products from Kruger (tissues, toilet paper, etc.). It’s worth $800. Entry Frequency: single Expires: December 31, 2026 https://mykrugerproducts.ca/en-ca/campaigns/win-products"
+    },
+    {
+      "id": "1466515dffea",
+      "title": "Win 1 of 12 pairs of NHL tickets valued at $600 or 1 of 12 NHL Shop gift cards valued at $250",
+      "sponsor": "",
+      "prize": 600.0,
+      "expiry": "February 1, 2027",
+      "frequency": "Daily",
+      "eligibility": "Canada",
+      "source": "Contest Canada",
+      "url": "https://www.contestcanada.net/2026/12/15/win-1-of-12-pairs-of-nhl-tickets-valued-at-600-or-1-of-12-nhl-shop-gift-cards-valued-at-250/",
+      "note": "Win 1 of 12 pairs of NHL tickets valued at $600 or 1 of 12 NHL Shop gift cards valued at $250 You can enter this one using the free entry method, with a 25-word essay. There are 12 pairs of NHL tickets to be won ($600 value) and 12 NHL Shop gift cards of $250. Entry Frequency: daily Not open to: YT, NU Expires: February 1, 2027 https://games.circlek.com/ca/digital-coins/npe"
+    },
+    {
+      "id": "b48359dcfac5",
+      "title": "Win 1 of 7 pairs of NHL tickets valued at $700",
+      "sponsor": "",
+      "prize": 700.0,
+      "expiry": "January 15, 2027",
+      "frequency": "Daily",
+      "eligibility": "Canada",
+      "source": "Contest Canada",
+      "url": "https://www.contestcanada.net/2026/12/15/win-1-of-7-pairs-of-nhl-tickets-valued-at-700/",
+      "note": "Win 1 of 7 pairs of NHL tickets valued at $700 Registration is required, and you can enter once per day per household. There are 7 prizes of a pair of NHL tickets ($700 value). Entry Frequency: daily Membership required Expires: January 15, 2027 https://drinkbodyarmorpromos.ca/login?locale=en-CA"
     },
     {
       "id": "d85b8f309e29",
@@ -971,28 +935,40 @@
       "note": "Win 1 of 2 Level-2 EV chargers, valued at $549 The top prize is a Spark Level-2 EV Charger plus a $100 Starbucks gift card ($649 value). The secondary prize is a Level-2 EV Charger ($549 value). The Spark EV charger is unique in that you can earn cash back every time you charge! Entry Frequency: single Age: age of majority Expires: January 2, 2027 https://evcashback.ca/contest"
     },
     {
-      "id": "4525e5634243",
-      "title": "Win the cookbook “The Festive Baker”, valued at $50",
+      "id": "834f0b1bb4a9",
+      "title": "Win a 1-week trip to Greece with flights, hotels & tours valued at $10,000",
       "sponsor": "",
-      "prize": 50.0,
-      "expiry": "January 3, 2027",
-      "frequency": "Daily",
-      "eligibility": "Canada",
-      "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/14/win-the-cookbook-the-festive-baker-valued-at-50/",
-      "note": "Win the cookbook “The Festive Baker”, valued at $50 You can win this cookbook full of treats for every occasion from around the world, valued at $50. Entry Frequency: daily Expires: January 3, 2027 https://canadiancookbooks.ca/the-festive-baker-2/"
-    },
-    {
-      "id": "62c1a2f9e38a",
-      "title": "Win a 1-week all-inclusive trip to your choice of: Mexico, Costa Rica or Turks & Caicos, valued at $7,000",
-      "sponsor": "",
-      "prize": 7000.0,
-      "expiry": "January 6, 2027",
+      "prize": 43000.0,
+      "expiry": "January 31, 2027",
       "frequency": "Single",
       "eligibility": "Canada",
       "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/14/win-a-1-week-all-inclusive-trip-to-your-choice-of-mexico-costa-rica-or-turks-caicos-valued-at-7000/",
-      "note": "Win a 1-week all-inclusive trip to your choice of: Mexico, Costa Rica or Turks & Caicos, valued at $7,000 SK, MB, and ON residents, you can enter once per household for a chance to win an all-inclusive trip to Costa Rica valued at $7,000. Entry Frequency: single Open to: SK, MB, ON Expires: January 6, 2027 https://dufresne.ca/pages/sweepstakes-tiktok"
+      "url": "https://www.contestcanada.net/2026/12/15/win-a-1-week-trip-to-greece-with-flights-hotels-tours-valued-at-10000/",
+      "note": "December 15th, 2026 Win a 1-week trip to Greece with flights, hotels & tours valued at $10,000 We have over $43,000 in new contest prizes today. Let’s start with a chance to win a 1-week trip to Greece. It includes flights, hotel, and tours ($10,000 value). Entry Frequency: single Expires: January 31, 2027 https://labelleexcuse.com/fr/pages/concours"
+    },
+    {
+      "id": "f3a485842224",
+      "title": "Win a Vistek gift card valued at $2,000",
+      "sponsor": "",
+      "prize": 2000.0,
+      "expiry": "January 31, 2027",
+      "frequency": "Single",
+      "eligibility": "Canada",
+      "source": "Contest Canada",
+      "url": "https://www.contestcanada.net/2026/12/15/win-a-vistek-gift-card-valued-at-2000-3/",
+      "note": "Win a Vistek gift card valued at $2,000 You can win a $2,000 gift card for Vistek here. Entry Frequency: single Not open to: QC Expires: January 31, 2027 https://www.vistek.ca/sales/vistek-enews-giftcard-giveaway"
+    },
+    {
+      "id": "0a85e41b0972",
+      "title": "Win a 1-night stay at the Marriott in Trois-Rivieres, QC with VIP Cirque tickets valued at $1,500",
+      "sponsor": "",
+      "prize": 1500.0,
+      "expiry": "January 4, 2027",
+      "frequency": "Single",
+      "eligibility": "Canada",
+      "source": "Contest Canada",
+      "url": "https://www.contestcanada.net/2026/12/15/win-a-1-night-stay-at-the-marriott-in-trois-rivieres-qc-with-vip-cirque-tickets-valued-at-1500/",
+      "note": "Win a 1-night stay at the Marriott in Trois-Rivieres, QC with VIP Cirque tickets valued at $1,500 You can win a night’s stay in Trois-Rivières, along with VIP tickets for Cirque du Soleil’s tribute to Leonard Cohen ($1,500 value). Entry Frequency: single Expires: January 4, 2027 https://veroniquecloutier.com/concours/concours-vivez-lexperience-vip-du-spectacle-hommage-a-leonard-cohen-du-cirque-du-soleil"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:24:54.093786+00:00",
+  "updated_at": "2026-12-16T21:36:21.560563+00:00",
   "sources_checked": [
     "Contest Girl",
     "Contest Scoop",
@@ -165,18 +165,6 @@
       "source": "Contest Scoop",
       "url": "https://www.contestscoop.com/ctv-calgary-contests/",
       "note": "Win a Panorama Mountain Resort Ski Getaway | CTV… Prize: 2-night stay at Approach Hotel, Panorama Mountain Resort + 2 adult 1-day lift tickets (ARV $950) Entry Dates: Dec 14/26 – Dec 27/26 Who: AB, age of majority How: Submit online entry form Entry Limit: 1 entry/day + bonus entries Enter at: Enter at CTV Calgary Read More Canadian Contests Win trips KIM"
-    },
-    {
-      "id": "6aac124b245f",
-      "title": "Win Brita Canada & Lagostina Holiday Hosting Giveaway",
-      "sponsor": "",
-      "prize": 713.26,
-      "expiry": "",
-      "frequency": "Single",
-      "eligibility": "Canada",
-      "source": "Contest Scoop",
-      "url": "https://www.contestscoop.com/brita-canada-contest/",
-      "note": "Win Brita Canada & Lagostina Holiday Hosting Giveaway Prize: Brita Denali Pitcher with Elite Filter, extra Elite Filter, Ultra Max 27-Cup Dispenser with Elite Filter, Bronzeo Stainless Steel 12-Piece Cookware Set and Bronzeo 6-Piece Knife Set ($713.26) Ends: Dec 21/26 Who: Canada, age of majority How: Follow @brita.canada and @lagostinacanada, like post and comment Entry limit: Not specified Enter at: Visit Brita Canada Read More Canadian Contests Win trips Angie B"
     },
     {
       "id": "2e63a6f26448",
@@ -479,18 +467,6 @@
       "note": "FREEBIES Free Stuff to order today Newsletter Contest Submit"
     },
     {
-      "id": "0cf7aba517a3",
-      "title": "I always have to try when its TOOL,S lol",
-      "sponsor": "",
-      "prize": 0,
-      "expiry": "",
-      "frequency": "Single",
-      "eligibility": "Canada",
-      "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/06/win-1-of-13-ryobi-christmas-prizes-with-a-total-value-of-13500/comment-page-1/#comment-1013972",
-      "note": "alain lepage said I always have to try when its TOOL,S lol"
-    },
-    {
       "id": "cb8531e78a44",
       "title": "i was pre approved, though i never asked for one,...",
       "sponsor": "",
@@ -503,16 +479,28 @@
       "note": "Hope said i was pre approved, though i never asked for one,..."
     },
     {
-      "id": "d0625fff4c23",
-      "title": "I wounder if thats true we all know amazon is not...",
+      "id": "32d63f3eaf70",
+      "title": "Judy Wall",
       "sponsor": "",
       "prize": 0,
       "expiry": "",
       "frequency": "Single",
       "eligibility": "Canada",
       "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/05/win-a-5000-amazon-gift-card-or-1-of-5-1000-amazon-gift-cards-or-1-of-300-instant-win-prizes-valued-at-10-to-50/comment-page-1/#comment-1013973",
-      "note": "alain lepage said I wounder if thats true we all know amazon is not..."
+      "url": "https://www.facebook.com/",
+      "note": "Judy Wall said This is an essential!"
+    },
+    {
+      "id": "ede5218059a7",
+      "title": "Landmark Cinemas: Win a Trip to Universal Orlando Resort…",
+      "sponsor": "",
+      "prize": 0,
+      "expiry": "",
+      "frequency": "Daily",
+      "eligibility": "Canada",
+      "source": "Contest Scoop",
+      "url": "https://www.contestscoop.com/landmark-cinemas-canada-contests/",
+      "note": "Landmark Cinemas: Win a Trip to Universal Orlando Resort… Hey, movie lovers! Landmark Cinemas is back with great movies, and starting now, a new Landmark Cinema giveaway is live. Details below. Prizes: Vary by contest Ends: Varies by contest Who: BC, AB, SK, MB, ON, YT, 18+ How: Submit form & answer trivia Entry limit: 1/day Enter at: Landmark Cinemas Contest Page Read More Canadian Contests Daily Entry Monthly Entry Win Gift Cards Win Prize Packs KIM"
     },
     {
       "id": "fd5bcd3adf24",
@@ -839,88 +827,124 @@
       "note": "Win 1 of 5 cash prizes in the HUGE $1,000 Christmas Giveaway 2026 It’s the 14th annual Christmas Giveaway from GeniusCash and there are some great cash prizes to be won: $500, $250, $150, and 2 prizes of $50. You can get up to 60 entries in total, starting with 10 contest entries for downloading and registering for the GeniusCash app. Entry Frequency: Up to 60 entries Not open to: QC Age: age of majority Expires: December 16, 2026 https://geniuscash.com/s/wyIBxafXeDEV"
     },
     {
-      "id": "44c5196b354e",
-      "title": "Win a Made4 snow thrower valued at $1,800",
+      "id": "2ca6eba9c7ae",
+      "title": "Win 1 of 3 travel vouchers valued at $2,500",
       "sponsor": "",
-      "prize": 1800.0,
+      "prize": 2500.0,
+      "expiry": "December 17, 2026",
+      "frequency": "Single",
+      "eligibility": "Canada",
+      "source": "Contest Canada",
+      "url": "https://www.contestcanada.net/2026/12/16/win-1-of-3-travel-vouchers-valued-at-2500/",
+      "note": "Win 1 of 3 travel vouchers valued at $2,500 Visit @drinkryde.ca on Instagram for a chance to win 1 of 2 travel vouchers valued at $2,500. Entry Frequency: unlimited Expires: December 17, 2026 https://www.instagram.com/drinkryde.ca/reel/DgpeVAzPcpb/"
+    },
+    {
+      "id": "f31bfb586af1",
+      "title": "Win a Redtag gift card valued at $2,000 or 1 of 12 5-night accommodation packages in Cancun valued at $2,500",
+      "sponsor": "",
+      "prize": 2500.0,
+      "expiry": "December 18, 2026",
+      "frequency": "Single",
+      "eligibility": "Canada",
+      "source": "Contest Canada",
+      "url": "https://www.contestcanada.net/2026/12/16/win-a-redtag-gift-card-valued-at-2000-or-1-of-12-5-night-accommodation-packages-in-cancun-valued-at-2500/",
+      "note": "Win a Redtag gift card valued at $2,000 or 1 of 12 5-night accommodation packages in Cancun valued at $2,500 Visit @redtag.ca on Instagram for a chance to win a $2,000 Redtag gift card or 1 of 12 accommodation packages in Cancun, Mexico ($2,500 value). Entry Frequency: unlimited Expires: December 18, 2026 https://www.instagram.com/redtag.ca/reel/DgqBKiaDmA7/"
+    },
+    {
+      "id": "5a9dccd65b7d",
+      "title": "Win $1,000",
+      "sponsor": "",
+      "prize": 1000.0,
       "expiry": "December 19, 2026",
-      "frequency": "Daily",
-      "eligibility": "Canada",
-      "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/15/win-a-made4-snow-thrower-valued-at-1800/",
-      "note": "Win a Made4 snow thrower valued at $1,800 NB, NS, PEI and NL residents, you can win a snow thrower valued at $1,800. Entry Frequency: daily Open to: NB, NS, PE, NL Expires: December 19, 2026 https://www.ctvnews.ca/atlantic/contest-four/"
-    },
-    {
-      "id": "0b72003cbe84",
-      "title": "Win 1 of 27 pairs of New Year’s Eve tickets in Toronto, valued at $150",
-      "sponsor": "",
-      "prize": 150.0,
-      "expiry": "December 27, 2026",
       "frequency": "Single",
       "eligibility": "Canada",
       "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/15/win-1-of-27-pairs-of-new-years-eve-tickets-in-toronto-valued-at-150/",
-      "note": "Win 1 of 27 pairs of New Year’s Eve tickets in Toronto, valued at $150 27 winners will receive a pair of tickets for the New Years Eve show in Toronto ($150 value). Entry Frequency: single Not open to: QC Expires: December 27, 2026 https://www.chch.com/contest/the-countdown-tickets/"
+      "url": "https://www.contestcanada.net/2026/12/16/win-1000-296/",
+      "note": "Win $1,000 Check out the rules for details on the free email entry option. You can win $1,000. Entry Frequency: single Expires: December 19, 2026 https://noble-canada.com/pages/1000-giveaway"
     },
     {
-      "id": "ea8c7ebb6614",
-      "title": "Win an assortment of gift cards valued at $1,000",
+      "id": "d3538930b7d8",
+      "title": "Win a 4-night trip to Nassau, Bahamas with flights & accommodations valued at $9,260",
       "sponsor": "",
-      "prize": 1000.0,
+      "prize": 9260.0,
+      "expiry": "December 20, 2026",
+      "frequency": "Single",
+      "eligibility": "Canada",
+      "source": "Contest Canada",
+      "url": "https://www.contestcanada.net/2026/12/16/win-a-4-night-trip-to-nassau-bahamas-with-flights-accommodations-valued-at-9260/",
+      "note": "Win a 4-night trip to Nassau, Bahamas with flights & accommodations valued at $9,260 You can win a 4-night trip to the Bahamas. It’s not all-inclusive, but you wouldn’t hear me complaining if I won it! Total value is $9,260. Entry Frequency: single Expires: December 20, 2026 https://contest.aircanadavacations.com/gem-of-a-getaway"
+    },
+    {
+      "id": "b28969e56069",
+      "title": "Win 1 of 2 Weathertech gift cards valued at $500",
+      "sponsor": "",
+      "prize": 500.0,
+      "expiry": "December 20, 2026",
+      "frequency": "Single",
+      "eligibility": "Canada",
+      "source": "Contest Canada",
+      "url": "https://www.contestcanada.net/2026/12/16/win-1-of-2-weathertech-gift-cards-valued-at-500/",
+      "note": "Win 1 of 2 Weathertech gift cards valued at $500 Quebec residents, you can win 1 of 2 gift cards for Weathertech, valued at $500. Entry Frequency: single Open to: QC Expires: December 20, 2026 https://rpmweb.ca/concours/fetes2026"
+    },
+    {
+      "id": "cbd86264cbdb",
+      "title": "Win 2 Smile gift cards valued at $2,000",
+      "sponsor": "",
+      "prize": 2000.0,
+      "expiry": "December 22, 2026",
+      "frequency": "Single",
+      "eligibility": "Canada",
+      "source": "Contest Canada",
+      "url": "https://www.contestcanada.net/2026/12/16/win-2-smile-gift-cards-valued-at-2000/",
+      "note": "Win 2 Smile gift cards valued at $2,000 Vancouver Island residents, submit a nomination for a chance to win $2,000 in gift cards. Entry Frequency: single Open to: BC Trivia/Product question response required Expires: December 22, 2026 https://cheknews.ca/thrifty-foods-pay-it-forward-contest-enter-to-win-a-1000-thrifty-foods-smile-card-for-yourself-plus-a-1000-smile-card-for-the-charity-of-your-choice/"
+    },
+    {
+      "id": "1805fdc4ea0f",
+      "title": "Win a 7 LP bundle of Christmas country music, valued at $250",
+      "sponsor": "",
+      "prize": 250.0,
+      "expiry": "December 24, 2026",
+      "frequency": "Single",
+      "eligibility": "Canada",
+      "source": "Contest Canada",
+      "url": "https://www.contestcanada.net/2026/12/16/win-a-7-lp-bundle-of-christmas-country-music-valued-at-250/",
+      "note": "Win a 7 LP bundle of Christmas country music, valued at $250 You can win a bundle of LPs here, valued at $250. Entry Frequency: single Not open to: QC Expires: December 24, 2026 https://dostuffmedia.com/giveaways/a-merry-country-christmas-sweepstakes"
+    },
+    {
+      "id": "b7bc606827a3",
+      "title": "Win 1 of 12 holiday prizes with a total value of $5,300",
+      "sponsor": "",
+      "prize": 5300.0,
+      "expiry": "December 30, 2026",
+      "frequency": "Single",
+      "eligibility": "Canada",
+      "source": "Contest Canada",
+      "url": "https://www.contestcanada.net/2026/12/16/win-1-of-12-holiday-prizes-with-a-total-value-of-5300/",
+      "note": "Win 1 of 12 holiday prizes with a total value of $5,300 There are 12 contests hosted by Pearson Airport. The total value of all prizes is $5,300. Complete the entry form at the bottom of the page linked below and you’ll have a chance at all of the prizes. Entry Frequency: single Not open to: QC Expires: December 30, 2026 https://www.torontopearson.com/en/holiday#holiday-contest"
+    },
+    {
+      "id": "3dc7da58971d",
+      "title": "Win $10,000 or 1 of 10 Jiffy gift cards valued at $1,000",
+      "sponsor": "",
+      "prize": 87000.0,
       "expiry": "December 31, 2026",
       "frequency": "Single",
       "eligibility": "Canada",
       "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/15/win-an-assortment-of-gift-cards-valued-at-1000/",
-      "note": "Win an assortment of gift cards valued at $1,000 BC residents, you can win a bunch of gift cards, valued at $1,000 in total. Entry Frequency: single Open to: BC Expires: December 31, 2026 https://thedrive.ca/winbig/"
+      "url": "https://www.contestcanada.net/2026/12/16/win-10000-or-1-of-10-jiffy-gift-cards-valued-at-1000/",
+      "note": "December 16th, 2026 Win $10,000 or 1 of 10 Jiffy gift cards valued at $1,000 Alright folks, we have over $87,000 in new contest prize values today. To start, you can enter this one if you’re a member of a recognized Belair Direct affinity group. The prize is $10,000 or 1 of 10 Jiffy gift cards valued at $1,000 each. Entry Frequency: single Not open to: NU Expires: December 31, 2026 https://cloud.information.belairdirect.com/livinglargecontest"
     },
     {
-      "id": "b2a10aebda47",
-      "title": "Win an Ion Fishing prize pack valued at $1,000",
+      "id": "1c64ada18991",
+      "title": "Win 1 of 30 pairs of Bauer hockey skates valued at $400",
       "sponsor": "",
-      "prize": 1000.0,
-      "expiry": "December 31, 2026",
-      "frequency": "Monthly",
-      "eligibility": "Canada",
-      "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/15/win-an-ion-fishing-prize-pack-valued-at-1000/",
-      "note": "Win an Ion Fishing prize pack valued at $1,000 You can win a prize pack of fishing gear valued at $1,000. Entry Frequency: single Expires: December 31, 2026 https://thefishinhole.com/monthly-fishing-contest/"
-    },
-    {
-      "id": "26ded89fb6f9",
-      "title": "Win a 1-year supply of Kruger products valued at $800",
-      "sponsor": "",
-      "prize": 800.0,
+      "prize": 400.0,
       "expiry": "December 31, 2026",
       "frequency": "Single",
       "eligibility": "Canada",
       "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/15/win-a-1-year-supply-of-kruger-products-valued-at-800-6/",
-      "note": "Win a 1-year supply of Kruger products valued at $800 Here’s a chance to win a year’s worth of paper products from Kruger (tissues, toilet paper, etc.). It’s worth $800. Entry Frequency: single Expires: December 31, 2026 https://mykrugerproducts.ca/en-ca/campaigns/win-products"
-    },
-    {
-      "id": "1466515dffea",
-      "title": "Win 1 of 12 pairs of NHL tickets valued at $600 or 1 of 12 NHL Shop gift cards valued at $250",
-      "sponsor": "",
-      "prize": 600.0,
-      "expiry": "February 1, 2027",
-      "frequency": "Daily",
-      "eligibility": "Canada",
-      "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/15/win-1-of-12-pairs-of-nhl-tickets-valued-at-600-or-1-of-12-nhl-shop-gift-cards-valued-at-250/",
-      "note": "Win 1 of 12 pairs of NHL tickets valued at $600 or 1 of 12 NHL Shop gift cards valued at $250 You can enter this one using the free entry method, with a 25-word essay. There are 12 pairs of NHL tickets to be won ($600 value) and 12 NHL Shop gift cards of $250. Entry Frequency: daily Not open to: YT, NU Expires: February 1, 2027 https://games.circlek.com/ca/digital-coins/npe"
-    },
-    {
-      "id": "b48359dcfac5",
-      "title": "Win 1 of 7 pairs of NHL tickets valued at $700",
-      "sponsor": "",
-      "prize": 700.0,
-      "expiry": "January 15, 2027",
-      "frequency": "Daily",
-      "eligibility": "Canada",
-      "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/15/win-1-of-7-pairs-of-nhl-tickets-valued-at-700/",
-      "note": "Win 1 of 7 pairs of NHL tickets valued at $700 Registration is required, and you can enter once per day per household. There are 7 prizes of a pair of NHL tickets ($700 value). Entry Frequency: daily Membership required Expires: January 15, 2027 https://drinkbodyarmorpromos.ca/login?locale=en-CA"
+      "url": "https://www.contestcanada.net/2026/12/16/win-1-of-30-pairs-of-bauer-hockey-skates-valued-at-400/",
+      "note": "Win 1 of 30 pairs of Bauer hockey skates valued at $400 Members of Bauer.com (free to join) can get up to 20 entries for a chance to win 1 of 30 pairs of Bauer skates ($400 value). Entry Frequency: Up to 20 entries Membership required Expires: December 31, 2026 https://ca.bauer.com/blogs/sweepstakes/bauer-mvp-custom-stick-sweepstakes-8"
     },
     {
       "id": "d85b8f309e29",
@@ -933,42 +957,6 @@
       "source": "Contest Canada",
       "url": "https://www.contestcanada.net/2026/12/12/win-1-of-2-level-2-ev-chargers-valued-at-549/",
       "note": "Win 1 of 2 Level-2 EV chargers, valued at $549 The top prize is a Spark Level-2 EV Charger plus a $100 Starbucks gift card ($649 value). The secondary prize is a Level-2 EV Charger ($549 value). The Spark EV charger is unique in that you can earn cash back every time you charge! Entry Frequency: single Age: age of majority Expires: January 2, 2027 https://evcashback.ca/contest"
-    },
-    {
-      "id": "834f0b1bb4a9",
-      "title": "Win a 1-week trip to Greece with flights, hotels & tours valued at $10,000",
-      "sponsor": "",
-      "prize": 43000.0,
-      "expiry": "January 31, 2027",
-      "frequency": "Single",
-      "eligibility": "Canada",
-      "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/15/win-a-1-week-trip-to-greece-with-flights-hotels-tours-valued-at-10000/",
-      "note": "December 15th, 2026 Win a 1-week trip to Greece with flights, hotels & tours valued at $10,000 We have over $43,000 in new contest prizes today. Let’s start with a chance to win a 1-week trip to Greece. It includes flights, hotel, and tours ($10,000 value). Entry Frequency: single Expires: January 31, 2027 https://labelleexcuse.com/fr/pages/concours"
-    },
-    {
-      "id": "f3a485842224",
-      "title": "Win a Vistek gift card valued at $2,000",
-      "sponsor": "",
-      "prize": 2000.0,
-      "expiry": "January 31, 2027",
-      "frequency": "Single",
-      "eligibility": "Canada",
-      "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/15/win-a-vistek-gift-card-valued-at-2000-3/",
-      "note": "Win a Vistek gift card valued at $2,000 You can win a $2,000 gift card for Vistek here. Entry Frequency: single Not open to: QC Expires: January 31, 2027 https://www.vistek.ca/sales/vistek-enews-giftcard-giveaway"
-    },
-    {
-      "id": "0a85e41b0972",
-      "title": "Win a 1-night stay at the Marriott in Trois-Rivieres, QC with VIP Cirque tickets valued at $1,500",
-      "sponsor": "",
-      "prize": 1500.0,
-      "expiry": "January 4, 2027",
-      "frequency": "Single",
-      "eligibility": "Canada",
-      "source": "Contest Canada",
-      "url": "https://www.contestcanada.net/2026/12/15/win-a-1-night-stay-at-the-marriott-in-trois-rivieres-qc-with-vip-cirque-tickets-valued-at-1500/",
-      "note": "Win a 1-night stay at the Marriott in Trois-Rivieres, QC with VIP Cirque tickets valued at $1,500 You can win a night’s stay in Trois-Rivières, along with VIP tickets for Cirque du Soleil’s tribute to Leonard Cohen ($1,500 value). Entry Frequency: single Expires: January 4, 2027 https://veroniquecloutier.com/concours/concours-vivez-lexperience-vip-du-spectacle-hommage-a-leonard-cohen-du-cirque-du-soleil"
     }
   ]
 }
